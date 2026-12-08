@@ -1,0 +1,10 @@
+{
+  "name": "timespace-units",
+  "version": "0.1.0",
+  "description": "Express durations in Bitcoin blocks first (1 block ~ 10 minutes), regular units second.",
+  "type": "module",
+  "main": "timespace-units.mjs",
+  "scripts": { "test": "node --test timespace-units.test.mjs" },
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
